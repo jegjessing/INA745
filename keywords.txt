@@ -1,0 +1,81 @@
+#######################################
+# Syntax Coloring Map for INA745
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+INA745	KEYWORD1
+INA745_Mode	KEYWORD1
+INA745_ConvTime	KEYWORD1
+INA745_Avg	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+begin	KEYWORD2
+reset	KEYWORD2
+resetAccumulators	KEYWORD2
+setConvDelay	KEYWORD2
+setMode	KEYWORD2
+setBusConvTime	KEYWORD2
+setShuntConvTime	KEYWORD2
+setTempConvTime	KEYWORD2
+setAveraging	KEYWORD2
+busVoltage	KEYWORD2
+current	KEYWORD2
+power	KEYWORD2
+dieTemperature	KEYWORD2
+energy	KEYWORD2
+charge	KEYWORD2
+busVoltageRaw	KEYWORD2
+currentRaw	KEYWORD2
+powerRaw	KEYWORD2
+dieTemperatureRaw	KEYWORD2
+energyRaw	KEYWORD2
+chargeRaw	KEYWORD2
+setCurrentOverLimit	KEYWORD2
+setCurrentUnderLimit	KEYWORD2
+setBusOverVoltage	KEYWORD2
+setBusUnderVoltage	KEYWORD2
+setTemperatureOverLimit	KEYWORD2
+setPowerOverLimit	KEYWORD2
+setAlertLatched	KEYWORD2
+setAlertPolarityInverted	KEYWORD2
+setAlertOnAveraged	KEYWORD2
+enableConversionReadyAlert	KEYWORD2
+readDiagAlert	KEYWORD2
+conversionReady	KEYWORD2
+manufacturerID	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+INA745_ADDR_DEFAULT	LITERAL1
+INA745_MODE_SHUTDOWN	LITERAL1
+INA745_MODE_CONT_ALL	LITERAL1
+INA745_MODE_CONT_BUS	LITERAL1
+INA745_MODE_CONT_TEMP	LITERAL1
+INA745_MODE_CONT_BUS_TEMP	LITERAL1
+INA745_MODE_CONT_TEMP_CURRENT	LITERAL1
+INA745_MODE_TRIG_BUS	LITERAL1
+INA745_MODE_TRIG_TEMP	LITERAL1
+INA745_MODE_TRIG_TEMP_BUS	LITERAL1
+INA745_MODE_TRIG_TEMP_CURRENT	LITERAL1
+INA745_MODE_TRIG_TEMP_CURRENT_BUS	LITERAL1
+INA745_CT_50US	LITERAL1
+INA745_CT_84US	LITERAL1
+INA745_CT_150US	LITERAL1
+INA745_CT_280US	LITERAL1
+INA745_CT_540US	LITERAL1
+INA745_CT_1052US	LITERAL1
+INA745_CT_2074US	LITERAL1
+INA745_CT_4120US	LITERAL1
+INA745_AVG_1	LITERAL1
+INA745_AVG_4	LITERAL1
+INA745_AVG_16	LITERAL1
+INA745_AVG_64	LITERAL1
+INA745_AVG_128	LITERAL1
+INA745_AVG_256	LITERAL1
+INA745_AVG_512	LITERAL1
+INA745_AVG_1024	LITERAL1
